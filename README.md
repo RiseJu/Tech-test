@@ -1,27 +1,102 @@
-# EmployeeManagement
+# Employee Management System
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 17.3.17.
+Mini HR Management System built with Angular 17 and Angular Material.
 
-## Development server
+---
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+## Features
 
-## Code scaffolding
+- Login Authentication
+- Route Guard
+- Employee List
+- Add Employee
+- Edit Employee
+- Delete Employee
+- Employee Detail
+- Search Employee
+- Sorting
+- Pagination
+- Snackbar Notification
+- Logout Session
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+---
 
-## Build
+## Tech Stack
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+- Angular 17
+- Angular Material
+- TypeScript
+- RxJS
+- Faker JS
 
-## Running unit tests
+---
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+## Installation
 
-## Running end-to-end tests
+Clone repository:
 
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
+```bash
+git clone <your-repository-url>
+```
 
-## Further help
+Install dependencies:
 
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+```bash
+npm install
+```
+
+---
+
+## Run Project
+
+```bash
+ng serve
+```
+
+Open browser:
+
+```bash
+http://localhost:4200
+```
+
+---
+
+## Login Credential
+
+```bash
+Username: admin
+Password: admin123
+```
+
+## Main Features Explanation
+
+### Authentication
+- Login using dummy authentication
+- Session stored in localStorage
+- Protected route using Auth Guard
+
+### Employee CRUD
+- Add new employee
+- Edit employee data
+- Delete employee
+- View employee detail
+
+### Employee Table
+- Angular Material Table
+- Pagination
+- Sorting
+- Search Filter
+
+---
+
+## Notes
+
+- This project uses dummy data generated using Faker JS.
+- No backend/API integration yet.
+- Built for technical assessment purposes.
+
+---
+
+## Author
+
+Developed by: YOUR_NAME

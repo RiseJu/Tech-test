@@ -1,0 +1,58 @@
+<div class="login-container">
+
+  <mat-card class="login-card">
+
+    <h1>Employee Management</h1>
+
+    <form [formGroup]="loginForm">
+
+      <mat-form-field appearance="outline" class="full-width">
+
+        <mat-label>Username</mat-label>
+
+        <input
+          matInput
+          formControlName="username"
+        />
+
+      </mat-form-field>
+
+      <mat-form-field appearance="outline" class="full-width">
+
+        <mat-label>Password</mat-label>
+
+        <input
+          matInput
+          [type]="hidePassword ? 'password' : 'text'"
+          formControlName="password"
+        />
+
+        <button
+          mat-icon-button
+          matSuffix
+          type="button"
+          (click)="hidePassword = !hidePassword">
+
+          <mat-icon>
+            {{ hidePassword ? 'visibility_off' : 'visibility' }}
+          </mat-icon>
+
+        </button>
+
+      </mat-form-field>
+
+      <button
+        mat-raised-button
+        color="primary"
+        class="full-width"
+        (click)="onLogin()">
+
+        Login
+
+      </button>
+
+    </form>
+
+  </mat-card>
+
+</div>
